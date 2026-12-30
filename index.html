@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>MinusX Open Source</title>
+<meta name="description" content="Explore Aslan, Artifactbin and MinusX for Metabase.">
+<link rel="icon" href="data:,">
+<style>
+@font-face{font-family:DM;src:url(aslan/dm-sans.woff2) format("woff2");font-weight:100 1000;font-display:swap}
+*{box-sizing:border-box}
+body{margin:auto;width:min(90%,1040px);color:#152044;font:18px/1.55 DM,sans-serif}
+header,header a:first-child,h2{display:flex;align-items:center;gap:12px}
+header{justify-content:space-between;padding:28px 0;border-bottom:1px solid #d9deef;font-size:16px}
+header a:first-child{color:inherit;font-size:23px;letter-spacing:-1px}
+a{color:#3044cf;font-weight:650;text-decoration:none}
+a:hover{text-decoration:underline;text-underline-offset:4px}
+h1,h2{line-height:1.05;letter-spacing:-.045em}
+h1{font-size:clamp(44px,7vw,80px);margin:6% 0 4%}
+h2{font-size:32px;margin:0}
+p{color:#4a5774;max-width:44ch;margin:16px 0 24px}
+.feature{display:grid;grid-template-columns:1fr 47%;align-items:center;background:#f3f6ff;border-radius:28px;padding:4% 3% 4% 5%;gap:3%}
+.feature h2{font-size:46px}
+.feature a{display:inline-block;background:#364dea;color:white;padding:12px 20px;border-radius:12px;font-size:16px}
+.art{width:100%;height:auto}
+.projects{display:grid;grid-template-columns:1fr 1fr;gap:8%;padding:5% 5% 8%}
+.projects article{display:flex;flex-direction:column;align-items:start}
+.projects a{margin-top:auto}
+@media(max-width:720px){.feature,.projects{grid-template-columns:1fr;gap:28px;padding:24px}h1{margin:36px 0 24px}.art{max-width:320px;justify-self:center}.projects{padding-block:36px}header{padding:16px 0}body{font-size:17px}}
+</style>
+</head>
+<body>
+<header><a href="./"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><path fill="#364dea" d="M0 12h10v6H0zM12 5h7l3 5 3-5h5l-5 10 5 10h-6l-3-5-3 5h-7l6-10z"/></svg>MinusX</a><a href="https://github.com/minusxai">GitHub ↗</a></header>
+<main>
+<h1>Open source projects</h1>
+<article class="feature">
+<div><h2><img src="aslan/aslan.svg" alt="" width="44" height="44">Aslan</h2>
+<p>Pair a web app with an AI agent on your computer. Choose the models it can use and the tools it can call. Disconnect whenever you like.</p>
+<a href="aslan/">Explore Aslan</a></div>
+<img class="art" src="aslan/pairing.svg" width="600" height="424" alt="A computer connected to a browser by a bright orange cable.">
+</article>
+<div class="projects">
+<article><h2>Artifactbin</h2><p>Create interactive documents with your agent. Work locally or host your own server to share them with others.</p><a href="https://github.com/minusxai/artifactbin">Artifactbin on GitHub ↗</a></article>
+<article><h2>MinusX for Metabase</h2><p>Ask questions about your dashboards in plain language, then follow up to understand what changed.</p><a href="https://github.com/minusxai/minusx-metabase">MinusX for Metabase on GitHub ↗</a></article>
+</div>
+</main>
+</body>
+</html>
